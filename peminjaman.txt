@@ -1,0 +1,70 @@
++--------------------------------+
+|           PEMINJAMAN           |
++--------------------------------+
+| id_peminjaman : 656363
+| id_anggota : 232107836
+| id_buku : 218305
+| tanggal_pinjam : REQUEST
+| batas_waktu : -
+| tanggal_kembali : -
+| status : 2
+| denda : 0
+| payment_request : -836765536
++--------------------------------+
+
++--------------------------------+
+|           PEMINJAMAN           |
++--------------------------------+
+| id_peminjaman : 656363
+| id_anggota : 232107836
+| id_buku : 218305
+| tanggal_pinjam : 2025-12-09
+| batas_waktu : 2025-12-12
+| tanggal_kembali : -
+| status : 1
+| denda : 0
+| payment_request : -836765536
++--------------------------------+
+
++--------------------------------+
+|           PEMINJAMAN           |
++--------------------------------+
+| id_peminjaman : 656363
+| id_anggota : 232107836
+| id_buku : 218305
+| tanggal_pinjam : 2025-12-09
+| batas_waktu : 2025-12-12
+| tanggal_kembali : -
+| status : 3
+| denda : 0
+| payment_request : -836765536
++--------------------------------+
+
++--------------------------------+
+|           PEMINJAMAN           |
++--------------------------------+
+| id_peminjaman : 656363
+| id_anggota : 232107836
+| id_buku : 218305
+| tanggal_pinjam : 2025-12-09
+| batas_waktu : 2025-12-12
+| tanggal_kembali : 2025-12-19
+| status : 0
+| denda : 1000
+| payment_request : -836765536
++--------------------------------+
+
++--------------------------------+
+|           PEMINJAMAN           |
++--------------------------------+
+| id_peminjaman : 656363
+| id_anggota : 232107836
+| id_buku : 218305
+| tanggal_pinjam : 2025-12-09
+| batas_waktu : 2025-12-12
+| tanggal_kembali : 2025-12-19
+| status : 0
+| denda : 1000
+| payment_request : 500
++--------------------------------+
+

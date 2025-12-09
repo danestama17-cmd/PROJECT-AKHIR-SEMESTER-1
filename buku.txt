@@ -1,0 +1,60 @@
++--------------------------------+
+|              BUKU              |
++--------------------------------+
+| id_buku : 030363
+| isbn : 978-602-02-0867-1
+| judul : MALIN KUNDANG
+| pengarang : DIAN APRILIA DEWI
+| penerbit : BHUANA ILMU POPULER
+| tahun : 2021
+| stok : 5
++--------------------------------+
+
++--------------------------------+
+|              BUKU              |
++--------------------------------+
+| id_buku : 218305
+| isbn : 909-174-04-0891-2
+| judul : BUMI MANUSIA
+| pengarang : PRAMOEDYA ANANTA TOER
+| penerbit : HASTA MITRA
+| tahun : 1980
+| stok : 5
++--------------------------------+
+
++--------------------------------+
+|              BUKU              |
++--------------------------------+
+| id_buku : 256527
+| isbn : 890-840-05-0966-3
+| judul : PEMULA CRYPTO
+| pengarang : TIMOTHY RONALD
+| penerbit : CRYPTOGRAFI
+| tahun : 2024
+| stok : 2
++--------------------------------+
+
++--------------------------------+
+|              BUKU              |
++--------------------------------+
+| id_buku : 218305
+| isbn : 909-174-04-0891-2
+| judul : BUMI MANUSIA
+| pengarang : PRAMOEDYA ANANTA TOER
+| penerbit : HASTA MITRA
+| tahun : 1980
+| stok : 4
++--------------------------------+
+
++--------------------------------+
+|              BUKU              |
++--------------------------------+
+| id_buku : 218305
+| isbn : 909-174-04-0891-2
+| judul : BUMI MANUSIA
+| pengarang : PRAMOEDYA ANANTA TOER
+| penerbit : HASTA MITRA
+| tahun : 1980
+| stok : 5
++--------------------------------+
+
